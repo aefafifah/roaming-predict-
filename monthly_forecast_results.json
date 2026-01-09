@@ -1,0 +1,17 @@
+{
+    "model_type": "Holt-Winters",
+    "forecast_periods": 3,
+    "forecast_values": [
+        4370853956.782373,
+        3558942265.2755923,
+        4151801707.0742335
+    ],
+    "forecast_dates": [
+        "2026-01",
+        "2026-02",
+        "2026-03"
+    ],
+    "last_actual": 6048941651.0,
+    "expected_growth": -33.42307560455697,
+    "seasonal_strength": 686914952.1504738
+}

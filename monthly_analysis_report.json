@@ -1,0 +1,121 @@
+{
+    "peak_month": {
+        "name": "July",
+        "revenue": 9622100379.0,
+        "strategies": [
+            "Allocate maximum marketing budget",
+            "Ensure sufficient inventory and staff",
+            "Launch premium packages with higher margins",
+            "Run loyalty programs to retain customers"
+        ]
+    },
+    "low_month": {
+        "name": "February",
+        "revenue": 2987303799.0,
+        "strategies": [
+            "Introduce promotional discounts",
+            "Target new customer segments",
+            "Bundle packages with complementary services",
+            "Focus on customer retention programs"
+        ]
+    },
+    "seasonal_variation": 222.09982735003376,
+    "monthly_stats": {
+        "1": {
+            "rev_sum": 3585800886.0,
+            "rev_mean": 676566.0,
+            "rev_count": 5300.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18514.0,
+            "trx_sum": 5305.0
+        },
+        "2": {
+            "rev_sum": 2987303799.0,
+            "rev_mean": 676626.0,
+            "rev_count": 4415.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18522.0,
+            "trx_sum": 4418.0
+        },
+        "3": {
+            "rev_sum": 8982921442.0,
+            "rev_mean": 677956.0,
+            "rev_count": 13250.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18558.0,
+            "trx_sum": 13267.0
+        },
+        "4": {
+            "rev_sum": 4321615504.0,
+            "rev_mean": 676627.0,
+            "rev_count": 6387.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18700.0,
+            "trx_sum": 6393.0
+        },
+        "5": {
+            "rev_sum": 4880132425.0,
+            "rev_mean": 678456.0,
+            "rev_count": 7193.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18610.0,
+            "trx_sum": 7203.0
+        },
+        "6": {
+            "rev_sum": 3609676339.0,
+            "rev_mean": 672318.0,
+            "rev_count": 5369.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18566.0,
+            "trx_sum": 5375.0
+        },
+        "7": {
+            "rev_sum": 9622100379.0,
+            "rev_mean": 676945.0,
+            "rev_count": 14214.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18597.0,
+            "trx_sum": 14248.0
+        },
+        "8": {
+            "rev_sum": 5461284500.0,
+            "rev_mean": 679011.0,
+            "rev_count": 8043.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18666.0,
+            "trx_sum": 8054.0
+        },
+        "9": {
+            "rev_sum": 4202983133.0,
+            "rev_mean": 674203.0,
+            "rev_count": 6234.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18673.0,
+            "trx_sum": 6242.0
+        },
+        "10": {
+            "rev_sum": 3681965757.0,
+            "rev_mean": 670301.0,
+            "rev_count": 5493.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18480.0,
+            "trx_sum": 5500.0
+        },
+        "11": {
+            "rev_sum": 3024656638.0,
+            "rev_mean": 676657.0,
+            "rev_count": 4470.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18789.0,
+            "trx_sum": 4479.0
+        },
+        "12": {
+            "rev_sum": 6048941651.0,
+            "rev_mean": 676615.0,
+            "rev_count": 8940.0,
+            "b_day_mean": 37.0,
+            "b_quota_bns_mb_mean": 18518.0,
+            "trx_sum": 8948.0
+        }
+    }
+}

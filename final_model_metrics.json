@@ -1,0 +1,46 @@
+{
+    "model_name": "Gradient Boosting",
+    "timestamp": "2026-01-09 21:52:53",
+    "data_info": {
+        "total_records": 89308,
+        "train_samples": 71446,
+        "test_samples": 17862,
+        "features_used": {
+            "numerical": [
+                "b_day",
+                "b_quota_bns_mb",
+                "trx",
+                "subs",
+                "month"
+            ],
+            "categorical": [
+                "package_category",
+                "c_area",
+                "duration_group"
+            ]
+        }
+    },
+    "performance_metrics": {
+        "train_r2": 0.971234777220311,
+        "test_r2": 0.9721890796808818,
+        "test_rmse": 37509.94468045319,
+        "test_mae": 18184.234618320086,
+        "test_mape": 3.097306011614389,
+        "overall_accuracy": 96.90269398838561,
+        "overfitting": -0.0009543024605707107
+    },
+    "prediction_confidence": {
+        "residuals_std": 37509.939065780585,
+        "confidence_95": 73519.48056892994,
+        "confidence_99": 96625.6030334508,
+        "reliability_20pct": 97.56466241182399
+    },
+    "model_type": "GradientBoostingRegressor",
+    "monthly_accuracy_summary": {
+        "best_month": "November",
+        "best_accuracy": 97.1390420586877,
+        "worst_month": "August",
+        "worst_accuracy": 96.59630022099107,
+        "seasonal_variation": 0.5427418376966413
+    }
+}

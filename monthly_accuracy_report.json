@@ -1,0 +1,142 @@
+{
+    "best_model": "Gradient Boosting",
+    "overall_accuracy": 96.90269398838561,
+    "overall_r2": 0.9721890796808818,
+    "monthly_accuracy": [
+        {
+            "month": 1,
+            "month_name": "January",
+            "samples": 1091,
+            "actual_mean": 668693.7149404216,
+            "predicted_mean": 667652.8374481536,
+            "mape": 2.864850410387254,
+            "std_error": 5.346990024183502,
+            "accuracy": 97.13514958961275
+        },
+        {
+            "month": 2,
+            "month_name": "February",
+            "samples": 890,
+            "actual_mean": 682268.5898876404,
+            "predicted_mean": 684373.1401947171,
+            "mape": 2.924304572867368,
+            "std_error": 5.116646471401947,
+            "accuracy": 97.07569542713263
+        },
+        {
+            "month": 3,
+            "month_name": "March",
+            "samples": 2634,
+            "actual_mean": 676000.9043280182,
+            "predicted_mean": 676864.077868496,
+            "mape": 3.212641656689581,
+            "std_error": 7.176671508182689,
+            "accuracy": 96.78735834331042
+        },
+        {
+            "month": 4,
+            "month_name": "April",
+            "samples": 1333,
+            "actual_mean": 668029.7636909228,
+            "predicted_mean": 667895.4537982461,
+            "mape": 3.24571331731574,
+            "std_error": 6.201494494966325,
+            "accuracy": 96.75428668268427
+        },
+        {
+            "month": 5,
+            "month_name": "May",
+            "samples": 1406,
+            "actual_mean": 674414.7375533428,
+            "predicted_mean": 674046.0077822531,
+            "mape": 2.997493982750023,
+            "std_error": 6.414193679240189,
+            "accuracy": 97.00250601724997
+        },
+        {
+            "month": 6,
+            "month_name": "June",
+            "samples": 1130,
+            "actual_mean": 681038.2053097346,
+            "predicted_mean": 679769.0412316506,
+            "mape": 3.0610880265796974,
+            "std_error": 7.164619452020098,
+            "accuracy": 96.9389119734203
+        },
+        {
+            "month": 7,
+            "month_name": "July",
+            "samples": 2886,
+            "actual_mean": 674682.4428274428,
+            "predicted_mean": 675159.3026329883,
+            "mape": 3.094847017896937,
+            "std_error": 6.732240102564832,
+            "accuracy": 96.90515298210306
+        },
+        {
+            "month": 8,
+            "month_name": "August",
+            "samples": 1571,
+            "actual_mean": 679177.294716741,
+            "predicted_mean": 679155.7842052724,
+            "mape": 3.4036997790089325,
+            "std_error": 7.515363767348501,
+            "accuracy": 96.59630022099107
+        },
+        {
+            "month": 9,
+            "month_name": "September",
+            "samples": 1236,
+            "actual_mean": 673538.8398058253,
+            "predicted_mean": 672925.6569863929,
+            "mape": 3.034682114981255,
+            "std_error": 5.712970700985534,
+            "accuracy": 96.96531788501875
+        },
+        {
+            "month": 10,
+            "month_name": "October",
+            "samples": 1025,
+            "actual_mean": 678063.7970731708,
+            "predicted_mean": 678344.0001429092,
+            "mape": 2.9158506739641306,
+            "std_error": 5.639069634141213,
+            "accuracy": 97.08414932603587
+        },
+        {
+            "month": 11,
+            "month_name": "November",
+            "samples": 868,
+            "actual_mean": 666867.8237327189,
+            "predicted_mean": 666618.3833391032,
+            "mape": 2.860957941312291,
+            "std_error": 5.236281520670302,
+            "accuracy": 97.1390420586877
+        },
+        {
+            "month": 12,
+            "month_name": "December",
+            "samples": 1792,
+            "actual_mean": 669394.6155133928,
+            "predicted_mean": 668742.7955438697,
+            "mape": 3.142796178529696,
+            "std_error": 5.959606498553998,
+            "accuracy": 96.8572038214703
+        }
+    ],
+    "best_month": {
+        "name": "November",
+        "mape": 2.860957941312291,
+        "accuracy": 97.1390420586877,
+        "samples": 868
+    },
+    "worst_month": {
+        "name": "August",
+        "mape": 3.4036997790089325,
+        "accuracy": 96.59630022099107,
+        "samples": 1571
+    },
+    "test_samples": 17862,
+    "train_samples": 71446,
+    "timestamp": "2026-01-09 21:52:49"
+}
